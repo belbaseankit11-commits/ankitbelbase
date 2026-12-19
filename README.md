@@ -12,6 +12,7 @@ js/main.js            Mobile menu and active-section highlighting
 assets/
   Ankit_Belbase_CV.pdf   Downloadable CV
   img/                   Portrait (two sizes) and apple-touch icon
+  img/papers/            Graphical abstracts (thumbnail and full size) for each paper
 .nojekyll             Tells GitHub Pages to serve files as they are
 ```
 
@@ -36,11 +37,12 @@ All paths are relative, so the site works under a project URL such as `https://U
 ## Before publishing: things to check
 
 - **LinkedIn and GitHub:** no URLs were supplied, so they are left out. In `index.html`, uncomment the marked lines (in the home links and in the Contact section) and add your URLs.
-- **Co-authored papers:** the CV lists only the first author followed by "et al." for four papers. Replace "Yun, **Belbase**, et al." (and the equivalent lines) with the full author lists from the publisher pages. Add volume and article numbers where available.
+- **Co-authored papers:** seven papers show shortened author lists ("et al.") taken from your publications list. Replace them with the full author lists from the publisher pages, and add volume and article numbers where available.
+- **First-author paper:** the author list on the site has 12 names (from a collaborator's site that cites the published paper), while your Word list shows 5. Check the publisher page and edit if needed.
 - **Paper status:** all five journal papers are marked "Published" because the CV gives final DOIs. Change the label if any of them is not yet in print.
-- **Privacy:** the website does not show your phone number or your referees' details, but the CV PDF does. Use a shortened PDF for the website if you prefer.
+- **Privacy:** the References section and the CV PDF show your referees' emails and phone numbers publicly. Remove the `references` section in `index.html` (and its menu link) if you would rather share them on request.
 - **Dates:** the MS and consultant positions are shown with end dates from the CV. Update them if your situation changes.
 
 ## Updating content
 
-Everything lives in `index.html`. To add a publication, copy an existing `<li>` inside the `pub-list` and edit the title, authors, venue and DOI. Put the newest year first.
+Everything lives in `index.html`. To add a publication, copy an existing `<li class="media-item">` inside the `pub-list`, edit the title, authors, venue and DOI, and put a graphical abstract in `assets/img/papers/` (a ~560 px thumbnail and a larger version). Put the newest year first.

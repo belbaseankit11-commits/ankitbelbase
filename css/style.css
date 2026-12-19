@@ -193,3 +193,29 @@ p { margin: 0 0 1rem; }
   .site-header, .skip-link { display: none; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* Figures beside publications and projects */
+.media-item {
+  display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1.5rem; align-items: start;
+}
+.media-img { display: block; border: 1px solid var(--border); background: var(--bg); padding: 4px; }
+.media-img img { width: 100%; height: auto; }
+.media-img:hover { border-color: var(--heading); }
+.media-text > :last-child { margin-bottom: 0; }
+.pub-list.plain li { display: block; }
+.project.media-item.featured { grid-template-columns: 15rem minmax(0, 1fr); }
+
+@media (max-width: 760px) {
+  .media-item, .project.media-item.featured { grid-template-columns: 1fr; gap: .75rem; }
+  .media-img { max-width: 22rem; }
+}
+
+.proceedings { max-width: var(--measure); }
+.proceedings li { margin-bottom: .75rem; }
+
+/* References */
+.ref-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.ref h3 { margin-bottom: .35rem; }
+.ref p { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .ref-grid { grid-template-columns: 1fr; gap: 1.25rem; } }
+.site-nav ul { gap: 1.1rem; }
